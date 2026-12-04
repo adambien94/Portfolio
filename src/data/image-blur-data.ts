@@ -12,12 +12,15 @@ export const imageBlurData: Record<string, string> = {
   "/projects/doors/Doors-4.png": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAsABUB8JYwAAuQaZFgAAP7rMbVxWaIKc6zF4DLct5z52Op5m04D+TP40gTWM6zflEAA",
   "/projects/flowboard/Flowboard-1.png": "data:image/webp;base64,UklGRiwAAABXRUJQVlA4ICAAAABQAQCdASoQAAoABUB8JZwABAAAAP7v43+1NWuKjZAAAA==",
   "/projects/flowboard/Flowboard-2.png": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAAAwAQCdASoQAA8ABUB8JZwAA3AA/vA+ZMCRoCg3ONqAUAAA",
-  "/projects/invite/invite-1.png": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABwAQCdASoQAAoABUB8JZw3A4AcYAD+73CMZZrXX3ROxmm/lLvXE/ajXRpClflUhmnF7PBAHqPShupZnAgAAA==",
-  "/projects/invite/invite-10.png": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAwCdASoQACMAPyV6slOuJ6SitUgBwCSJaQAAeVz7ar4Rm5G8AAD+bqfyBYv64ubJ359Tu7XxpiZze3NS5h+DczgkugWNJrBQ3aihumXSPW8EFuu3IReTh2nPQbo+D0vFwAAA",
-  "/projects/invite/invite-5.png": "data:image/webp;base64,UklGRioAAABXRUJQVlA4IB4AAAAwAQCdASoQAAoABUB8JZwAA3AA/vAygmP7M8AgAAA=",
-  "/projects/invite/invite-6.png": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAoABUB8JZwAArFaDJ8KAAD+5+wkcslxDyrWpwrfMFUKsK/yCRDRFfIpH4V43Pu7um4AAAA=",
-  "/projects/invite/invite-7.png": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAQCdASoQAAoABUB8JaQAAueHXAcAAAD+7U6r1tWE+CYbkjWNl8MrhzTzy0ISAligAA==",
-  "/projects/invite/invite-9.png": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAwCdASoQACMAPyl4slOuJySitUgBwCUJZwDMWAz3lcNtdu8agADsiQ55b1lk4xuR2D0TRf3TGZUQV5V3jnW1Ql0chAhNDZZtOSnR6tw0O4AA",
+  "/projects/invite/features.webp": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAABwAQCdASoQAAoABUB8JZ2HgAGIAAD+8C5+uB+bERBmLIgIAAA=",
+  "/projects/invite/hero.webp": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAoABUB8JZwAAtvfI6oAAP7tyIrP8PDNMknegdoxLbsQsXLjxvoUAAA=",
+  "/projects/invite/invite-configurator.webp": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACwAQCdASoQAAoABUB8JZwAAueFsSYAAP7tUPF7rZrAcxQJwQNFjxHXUKAAAA==",
+  "/projects/invite/preview.webp": "data:image/webp;base64,UklGRjAAAABXRUJQVlA4ICQAAACQAQCdASoQAAoABUB8JaQAAudP3WAA/u1NtuH4hJBcDUVoAAA=",
+  "/projects/invite/publikacja.webp": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACwAQCdASoQAAoABUB8JZwAAtz9+4ogAP7tRU/0IOmFcyVqPAiIXHj5mRnY5NPJhnfgAA==",
+  "/projects/invite/rsvp-configurator-modal.webp": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAQCdASoQABAABUB8JaQAAurxqmvUIAAA/mRyr+RXDd2tFJ5Wz55Lqrxv2kLVQuAAAA==",
+  "/projects/invite/rsvp-configurator.webp": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAAAwAQCdASoQAA0ABUB8JZwAA3AA/vARryURnQ/bchBcIAAA",
+  "/projects/invite/rsvp.webp": "data:image/webp;base64,UklGRi4AAABXRUJQVlA4ICIAAABQAQCdASoQAAoABUB8JZwABDOAAP7wLukb+T56FcDHQIAA",
+  "/projects/invite/wedd-app-configurator.webp": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAACwAQCdASoQAAoABUB8JZwAAuQBxEiAAP7tUHhve6Jwst70BKJoWDw57Pgm2duoUAA=",
   "/projects/lerni/Lerni-1.png": "data:image/webp;base64,UklGRioAAABXRUJQVlA4IB4AAAAwAQCdASoQAAoABUB8JaQAA3AA/u/J+kJubweAAAA=",
   "/projects/lerni/Lerni-2.png": "data:image/webp;base64,UklGRjQAAABXRUJQVlA4ICgAAAAwAQCdASoQAAoABUB8JaQAA3AA/vA8ue2/IN24fLvnp/DMNva+QAAA",
   "/projects/lerni/Lerni-3.png": "data:image/webp;base64,UklGRigAAABXRUJQVlA4IBwAAAAwAQCdASoQAAoABUB8JaQAA3AA/u/iLHXBuQAA",
@@ -40,12 +43,15 @@ export const imageVersions: Record<string, string> = {
   "/projects/doors/Doors-4.png": "28d296b4",
   "/projects/flowboard/Flowboard-1.png": "4742b443",
   "/projects/flowboard/Flowboard-2.png": "ea435f63",
-  "/projects/invite/invite-1.png": "959a4b41",
-  "/projects/invite/invite-10.png": "a1aef145",
-  "/projects/invite/invite-5.png": "31fce98b",
-  "/projects/invite/invite-6.png": "9983ddd1",
-  "/projects/invite/invite-7.png": "db2a1982",
-  "/projects/invite/invite-9.png": "5f16a0a4",
+  "/projects/invite/features.webp": "644b0e65",
+  "/projects/invite/hero.webp": "4de7f9e4",
+  "/projects/invite/invite-configurator.webp": "075459c3",
+  "/projects/invite/preview.webp": "8d163ce5",
+  "/projects/invite/publikacja.webp": "e154b4eb",
+  "/projects/invite/rsvp-configurator-modal.webp": "14b9f4fa",
+  "/projects/invite/rsvp-configurator.webp": "c544948e",
+  "/projects/invite/rsvp.webp": "66788a96",
+  "/projects/invite/wedd-app-configurator.webp": "325669dd",
   "/projects/lerni/Lerni-1.png": "8f866f9a",
   "/projects/lerni/Lerni-2.png": "3ea263fd",
   "/projects/lerni/Lerni-3.png": "b38ccc41",
@@ -101,29 +107,41 @@ export const imageDimensions: Record<string, { width: number; height: number }> 
     "width": 2086,
     "height": 1928
   },
-  "/projects/invite/invite-1.png": {
-    "width": 3422,
-    "height": 2164
+  "/projects/invite/features.webp": {
+    "width": 3456,
+    "height": 2136
   },
-  "/projects/invite/invite-10.png": {
-    "width": 770,
+  "/projects/invite/hero.webp": {
+    "width": 3456,
+    "height": 2136
+  },
+  "/projects/invite/invite-configurator.webp": {
+    "width": 3456,
+    "height": 2162
+  },
+  "/projects/invite/preview.webp": {
+    "width": 3456,
+    "height": 2136
+  },
+  "/projects/invite/publikacja.webp": {
+    "width": 3456,
+    "height": 2162
+  },
+  "/projects/invite/rsvp-configurator-modal.webp": {
+    "width": 1672,
     "height": 1688
   },
-  "/projects/invite/invite-5.png": {
-    "width": 3456,
-    "height": 2164
+  "/projects/invite/rsvp-configurator.webp": {
+    "width": 1732,
+    "height": 1384
   },
-  "/projects/invite/invite-6.png": {
+  "/projects/invite/rsvp.webp": {
     "width": 3456,
-    "height": 2166
+    "height": 2136
   },
-  "/projects/invite/invite-7.png": {
+  "/projects/invite/wedd-app-configurator.webp": {
     "width": 3456,
-    "height": 2166
-  },
-  "/projects/invite/invite-9.png": {
-    "width": 770,
-    "height": 1688
+    "height": 2162
   },
   "/projects/lerni/Lerni-1.png": {
     "width": 3456,

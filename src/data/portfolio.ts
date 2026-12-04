@@ -33,7 +33,7 @@ export const projects = [
   {
     id: "invite",
     name: "Invite",
-    description: "SaaS platform for online wedding invitations.",
+    description: "SaaS for online wedding invitations and a guest wedding app.",
     inProgress: true,
     stack: [
       "Next.js",
